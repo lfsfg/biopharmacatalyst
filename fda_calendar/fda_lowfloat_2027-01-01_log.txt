@@ -1,0 +1,12 @@
+FDA Low-Float Scanner — Summary Log
+============================================================
+Run timestamp (ET): 2027-01-01 19:57:09 EST
+
+Total FDA events scraped:        0
+Events after date + float filter: 0
+
+Scraping / pipeline errors (1):
+  - No events extracted from any scraping method
+2027-01-02 01:01:03,912 [INFO] Summary log written → /home/runner/work/biopharmacatalyst/biopharmacatalyst/fda_calendar/fda_lowfloat_2027-01-01_log.txt
+2027-01-02 01:01:03,912 [INFO] SKIP_GIT_PUSH set — skipping local git push (handled by CI)
+2027-01-02 01:01:03,912 [INFO] === Scan complete ===
